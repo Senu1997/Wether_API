@@ -1,0 +1,21 @@
+[2026-12-07T06:55:41.720+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-07T06:55:41.757+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: weather_etl_local.extract_weather_data manual__2026-12-07T06:53:37.007465+00:00 [queued]>
+[2026-12-07T06:55:41.772+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: weather_etl_local.extract_weather_data manual__2026-12-07T06:53:37.007465+00:00 [queued]>
+[2026-12-07T06:55:41.773+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 2
+[2026-12-07T06:55:41.789+0000] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): extract_weather_data> on 2026-12-07 06:53:37.007465+00:00
+[2026-12-07T06:55:41.798+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=239) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2026-12-07T06:55:41.800+0000] {standard_task_runner.py:72} INFO - Started process 241 to run task
+[2026-12-07T06:55:41.799+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'weather_etl_local', 'extract_weather_data', 'manual__2026-12-07T06:53:37.007465+00:00', '--job-id', '9', '--raw', '--subdir', 'DAGS_FOLDER/wet_etl_local.py', '--cfg-path', '/tmp/tmpuyblql7k']
+[2026-12-07T06:55:41.802+0000] {standard_task_runner.py:105} INFO - Job 9: Subtask extract_weather_data
+[2026-12-07T06:55:42.083+0000] {task_command.py:467} INFO - Running <TaskInstance: weather_etl_local.extract_weather_data manual__2026-12-07T06:53:37.007465+00:00 [running]> on host f317f6774909
+[2026-12-07T06:55:42.243+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='k.paramonova' AIRFLOW_CTX_DAG_ID='weather_etl_local' AIRFLOW_CTX_TASK_ID='extract_weather_data' AIRFLOW_CTX_EXECUTION_DATE='2026-12-07T06:53:37.007465+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-07T06:53:37.007465+00:00'
+[2026-12-07T06:55:42.298+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-07T06:55:42.628+0000] {logging_mixin.py:190} INFO - Weather data saved to /tmp/weather_data/weather_2026-12-06.json
+[2026-12-07T06:55:42.629+0000] {python.py:240} INFO - Done. Returned value was: /tmp/weather_data/weather_2026-12-06.json
+[2026-12-07T06:55:42.658+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-07T06:55:42.659+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=weather_etl_local, task_id=extract_weather_data, run_id=manual__2026-12-07T06:53:37.007465+00:00, execution_date=20261207T065337, start_date=20261207T065541, end_date=20261207T065542
+[2026-12-07T06:55:42.744+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-07T06:55:42.981+0000] {taskinstance.py:3901} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-12-07T06:55:42.984+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
